@@ -1,0 +1,25 @@
+name: gt_navigation
+description: "A production-ready Flutter navigation package with middleware, deep linking, nested navigation, custom transitions, and type-safe routing."
+version: 1.0.0
+homepage: https://github.com/AkashShahriar55/gt_navigation
+repository: https://github.com/AkashShahriar55/gt_navigation
+issue_tracker: https://github.com/AkashShahriar55/gt_navigation/issues
+topics:
+  - navigation
+  - router
+  - routing
+  - deep-linking
+  - middleware
+
+environment:
+  sdk: ^3.0.0
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
