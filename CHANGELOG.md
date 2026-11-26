@@ -5,6 +5,19 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.0] - 2026-11-26
+
+### Added
+- Modern Material 3 UI/UX architecture for the example app with dynamic Light & Dark mode switching.
+- Interactive authentication state switcher for real-time `AuthGuardMiddleware` verification.
+- Context-free overlay showcase demonstrating global `openDialog` interactions.
+- Deep linking simulation studio and custom animated transition screens.
+- Comprehensive widget smoke tests in `example/test/widget_test.dart`.
+
+### Changed
+- Modernized SDK analysis options for Flutter 3.50+ compatibility.
+- Cleaned code formatting across all public navigation classes.
+
 ## [1.0.0] - 2025-12-27
 
 ### Added

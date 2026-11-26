@@ -24,10 +24,10 @@ class AppRouteArguments {
 
   // Helper to merge all arguments into a single map for convenience
   Map<String, dynamic> toMap() => {
-    if (data != null) 'data': data,
-    ...queryParameters,
-    ...pathParameters,
-  };
+        if (data != null) 'data': data,
+        ...queryParameters,
+        ...pathParameters,
+      };
 
   // --- Typed Getters ---
 
@@ -127,15 +127,12 @@ class AppRoute {
   void _parsePath() {
     // Convert /user/:id to regex ^/user/([^/]+)$
     final parameterRegex = RegExp(r':(\w+)');
-    _pathParameterNames = parameterRegex
-        .allMatches(path)
-        .map((m) => m.group(1)!)
-        .toList();
+    _pathParameterNames =
+        parameterRegex.allMatches(path).map((m) => m.group(1)!).toList();
 
-    String regexString =
-        '^${path.replaceAllMapped(parameterRegex, (match) {
-          return r'([^/]+)';
-        })}\$';
+    String regexString = '^${path.replaceAllMapped(parameterRegex, (match) {
+      return r'([^/]+)';
+    })}\$';
 
     // Handle optional trailing slash
     if (!regexString.endsWith('/\$')) {

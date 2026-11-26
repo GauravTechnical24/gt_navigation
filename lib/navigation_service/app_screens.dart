@@ -31,7 +31,6 @@ class HomeScreen extends StatelessWidget {
             ),
             subtitle: 'Route: /detail/999?source=dashboard',
           ),
-
           _buildSectionHeader('UI Patterns'),
           _buildNavButton(
             context,
@@ -45,7 +44,6 @@ class HomeScreen extends StatelessWidget {
             () => _showDialogDemo(),
             subtitle: 'Global key based dialogs',
           ),
-
           _buildSectionHeader('Transitions'),
           _buildNavButton(
             context,
@@ -53,7 +51,6 @@ class HomeScreen extends StatelessWidget {
             () => AppRouter().navigateTo(Routes.transitions),
             subtitle: 'Slide, Fade, Scale, Rotation',
           ),
-
           _buildSectionHeader('Advanced'),
           _buildNavButton(
             context,

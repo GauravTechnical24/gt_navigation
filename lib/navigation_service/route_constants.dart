@@ -31,5 +31,4 @@ class Routes {
   static const String listviewService = '/listview_service';
   static const String textfieldService = '/textfield_service';
   static const String videoPlayerService = '/video_player_service';
-
 }

@@ -1,4 +1,3 @@
-
 import 'package:gt_navigation/navigation_service/app_screens.dart';
 
 import 'app_routes.dart';
@@ -43,6 +42,5 @@ class AppPages {
       builder: (context, args) => const TransitionDemoScreen(),
       transition: const AppTransition(type: AppTransitionType.rotation),
     ),
-    
   ];
 }
